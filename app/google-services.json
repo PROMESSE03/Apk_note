@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545804515503",
+    "project_id": "vocanote-8d545",
+    "storage_bucket": "vocanote-8d545.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545804515503:android:a8b6d1f8b12a2390d4bc5a",
+        "android_client_info": {
+          "package_name": "com.example.apk_note"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA883gf_JYwBduHbv46H_LnSaeZ7o8wFoQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

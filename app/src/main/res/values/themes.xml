@@ -1,0 +1,28 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Fichier qui définit le thème (les couleurs et le style général) de ton application. -->
+    <!-- Il contrôle par exemple la couleur de la barre du haut, des boutons, et du fond. -->
+
+    <!-- Thème de base de l’application -->
+    <style name="Base.Theme.Apk_note" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- “parent” indique que ton thème hérite du style Material Design 3 -->
+        <!-- “NoActionBar” signifie qu’on gère la Toolbar manuellement dans le layout. -->
+
+        <!-- Personnalisation du thème clair -->
+        <item name="colorPrimary">@color/orange</item>
+        <!-- Couleur principale utilisée pour les boutons et la barre d’action. -->
+
+        <item name="colorPrimaryVariant">@color/orange</item>
+        <!-- Variante de la couleur principale (souvent utilisée pour les nuances). -->
+
+        <item name="android:statusBarColor">@color/orange</item>
+        <!-- Couleur de la barre d’état (tout en haut de l’écran, là où il y a l’heure et la batterie). -->
+
+        <item name="android:windowLightStatusBar">false</item>
+        <!-- “false” indique que les icônes de la barre d’état sont claires (texte blanc). -->
+    </style>
+
+    <!-- Thème principal appliqué à ton application -->
+    <style name="Theme.Apk_note" parent="Base.Theme.Apk_note" />
+    <!-- Ce style hérite du précédent et est celui déclaré dans AndroidManifest.xml -->
+    <!-- C’est celui que ton application utilise réellement. -->
+</resources>

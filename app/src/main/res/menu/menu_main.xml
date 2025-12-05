@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:title="Rechercher"
+        android:icon="@android:drawable/ic_menu_search"
+        app:showAsAction="ifRoom|collapseActionView"
+        app:actionViewClass="androidx.appcompat.widget.SearchView" />
+
+    <!-- Sélection multiple -->
+    <item
+        android:id="@+id/action_select"
+        android:title="Sélectionner"
+        android:icon="@android:drawable/checkbox_on_background"
+        app:showAsAction="ifRoom" />
+
+    <!-- Partager (apparaît en mode sélection) -->
+    <item
+        android:id="@+id/action_share"
+        android:title="Partager"
+        android:icon="@android:drawable/ic_menu_share"
+        app:showAsAction="ifRoom"
+        android:visible="false" />
+
+    <!-- Supprimer plusieurs (apparaît en mode sélection) -->
+    <item
+        android:id="@+id/action_delete_multiple"
+        android:title="Supprimer"
+        android:icon="@android:drawable/ic_menu_delete"
+        app:showAsAction="ifRoom"
+        android:visible="false" />
+
+    <!-- Annuler sélection (apparaît en mode sélection) -->
+    <item
+        android:id="@+id/action_cancel_selection"
+        android:title="Annuler"
+        app:showAsAction="ifRoom"
+        android:visible="false" />
+
+    <!-- Déconnexion -->
+    <item
+        android:id="@+id/action_logout"
+        android:title="Déconnexion"
+        android:icon="@android:drawable/ic_lock_power_off"
+        app:showAsAction="ifRoom" />
+
+</menu>
